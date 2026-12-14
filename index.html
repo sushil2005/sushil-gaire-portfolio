@@ -1,164 +1,93 @@
-
-<html lang="en" class="dark">
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
+
     <title>Sushil Gaire | AI/ML Engineer & Full-Stack Developer</title>
     <meta name="description" content="Sushil Gaire is an Information Technology Engineering student and aspiring AI/ML Engineer focused on Artificial Intelligence, Machine Learning, Generative AI, Full-Stack Development, Automation and modern web technologies.">
     <meta name="keywords" content="Sushil Gaire, AI Engineer, Machine Learning, Full-Stack Developer, DevOps, Nepal College of Information Technology, NCIT, Portfolio">
     <meta name="author" content="Sushil Gaire">
-    
+    <meta name="theme-color" content="#f5f2ec">
+    <link rel="canonical" href="https://gairesushil.com.np/">
+
     <meta property="og:title" content="Sushil Gaire | AI/ML Engineer & Full-Stack Developer">
     <meta property="og:description" content="Explore the professional portfolio of Sushil Gaire — building intelligent applications, modern web experiences, and practical automation solutions.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://github.com/sushil2005">
-    
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>SG</text></svg>">
+    <meta property="og:url" content="https://gairesushil.com.np/">
+    <meta name="twitter:card" content="summary">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Manrope:wght@400;500;600;700&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23161412'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-style='italic' font-size='34' text-anchor='middle' fill='%23ff6a13'%3ESG%3C/text%3E%3C/svg%3E">
 
+    <link rel="preload" href="fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="vendor/fontawesome/css/fontawesome.min.css">
+    <link rel="stylesheet" href="vendor/fontawesome/css/solid.min.css">
+    <link rel="stylesheet" href="vendor/fontawesome/css/brands.min.css">
     <link rel="stylesheet" href="style.css">
 
-    <style id="theme-customizations">
-        /* Theme button */
-        .theme-toggle {
-            width: 42px;
-            height: 42px;
-            border: 1px solid rgba(99, 102, 241, 0.35);
-            border-radius: 12px;
-            background: linear-gradient(135deg, #6366f1, #8b5cf6);
-            color: #fff;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            transition: transform .25s ease, box-shadow .25s ease;
-            margin-left: 10px;
-        }
-
-        .theme-toggle:hover {
-            transform: translateY(-2px) rotate(8deg);
-            box-shadow: 0 8px 22px rgba(99, 102, 241, .25);
-        }
-
-        /* Professional light theme */
-        html.light-theme body {
-            background: #f7f8fc !important;
-            color: #172033 !important;
-        }
-
-        html.light-theme .header {
-            background: rgba(255, 255, 255, .88) !important;
-            border-bottom: 1px solid rgba(99, 102, 241, .16);
-            box-shadow: 0 8px 30px rgba(31, 41, 55, .06);
-            backdrop-filter: blur(16px);
-        }
-
-        html.light-theme .nav-link {
-            color: #475569 !important;
-        }
-
-        html.light-theme .nav-link:hover,
-        html.light-theme .nav-link.active {
-            color: #6366f1 !important;
-        }
-
-        html.light-theme .section,
-        html.light-theme .about-section,
-        html.light-theme .skills-section,
-        html.light-theme .experience-section,
-        html.light-theme .projects-section,
-        html.light-theme .education-section,
-        html.light-theme .certificates-section,
-        html.light-theme .community-section,
-        html.light-theme .contact-section {
-            background: linear-gradient(180deg, #ffffff 0%, #f7f8fc 100%) !important;
-        }
-
-        html.light-theme .hero-section {
-            background:
-                radial-gradient(circle at 15% 20%, rgba(99, 102, 241, .13), transparent 32%),
-                radial-gradient(circle at 85% 25%, rgba(236, 72, 153, .10), transparent 30%),
-                linear-gradient(135deg, #ffffff 0%, #f3f5ff 55%, #faf7ff 100%) !important;
-        }
-
-        html.light-theme .glass-card,
-        html.light-theme .timeline-content,
-        html.light-theme .contact-info,
-        html.light-theme .contact-form-wrapper,
-        html.light-theme .hobbies-tags-grid {
-            background: rgba(255, 255, 255, .78) !important;
-            border: 1px solid rgba(99, 102, 241, .12) !important;
-            box-shadow: 0 14px 35px rgba(30, 41, 59, .07) !important;
-            color: #334155 !important;
-        }
-
-        html.light-theme .section-title,
-        html.light-theme .section-header h2,
-        html.light-theme .glass-card h3,
-        html.light-theme .glass-card h4,
-        html.light-theme .project-name,
-        html.light-theme .timeline-content h3 {
-            color: #172033 !important;
-        }
-
-        html.light-theme .section-subtitle,
-        html.light-theme .glass-card p,
-        html.light-theme .project-desc,
-        html.light-theme .timeline-content p {
-            color: #64748b !important;
-        }
-
-        html.light-theme .footer {
-            background: linear-gradient(135deg, #eef2ff, #fdf2f8) !important;
-            color: #334155 !important;
-            border-top: 1px solid rgba(99, 102, 241, .12);
-        }
-
-        html.light-theme .footer a,
-        html.light-theme .footer p,
-        html.light-theme .footer h4 {
-            color: #334155 !important;
-        }
-
-        html.light-theme .theme-toggle {
-            background: linear-gradient(135deg, #0f172a, #334155);
-        }
-
-        @media (max-width: 768px) {
-            .theme-toggle {
-                width: 40px;
-                height: 40px;
-                margin-left: 6px;
-            }
-        }
-    </style>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Sushil Gaire",
+      "url": "https://gairesushil.com.np/",
+      "jobTitle": "AI/ML Engineer & Full-Stack Developer",
+      "alumniOf": "Nepal College of Information Technology",
+      "sameAs": [
+        "https://github.com/sushil2005",
+        "https://www.linkedin.com/in/sushil-gaire-585075332/",
+        "https://www.facebook.com/sushil.gaire.2025",
+        "https://www.instagram.com/itzsushilgaire/",
+        "https://www.tiktok.com/@sushil.gaire8"
+      ]
+    }
+    </script>
+    <script>
+        // Apply saved theme before first paint (no flash)
+        try {
+            var t = localStorage.getItem('portfolio-theme');
+            if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+        } catch (e) {}
+        document.documentElement.classList.add('js');
+    </script>
 </head>
 <body>
 
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
+    <!-- Loader -->
+    <div class="loader" id="loader" aria-hidden="true">
+        <div class="loader-inner">
+            <span class="loader-mark">S<em>G</em></span>
+            <span class="loader-count" id="loader-count">000</span>
+        </div>
+        <div class="loader-bar"><span id="loader-bar"></span></div>
+    </div>
+
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor-label" id="cursor-label"></span></div>
+
     <header id="header" class="header">
-        <nav class="nav-container">
-            <a href="#home" class="logo">
+        <nav class="nav-container" aria-label="Primary">
+            <a href="#home" class="logo" aria-label="Sushil Gaire — home">
                 <span class="logo-text">Sushil<span class="accent">.Gaire</span></span>
             </a>
-            
+
             <div class="nav-links" id="nav-links">
-                <a href="#home" class="nav-link active">Home</a>
-                <a href="#about" class="nav-link">About</a>
-                <a href="#skills" class="nav-link">Skills</a>
-                <a href="#experience" class="nav-link">Experience</a>
-                <a href="#projects" class="nav-link">Projects</a>
-                <a href="#education" class="nav-link">Education</a>
-                <a href="#certificates" class="nav-link">Certificates</a>
-                <a href="#community" class="nav-link">Community</a>
-                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#home" class="nav-link active"><span>Home</span></a>
+                <a href="#about" class="nav-link"><span>About</span></a>
+                <a href="#skills" class="nav-link"><span>Skills</span></a>
+                <a href="#experience" class="nav-link"><span>Experience</span></a>
+                <a href="#projects" class="nav-link"><span>Projects</span></a>
+                <a href="#education" class="nav-link"><span>Education</span></a>
+                <a href="#certificates" class="nav-link"><span>Certificates</span></a>
+                <a href="#community" class="nav-link"><span>Community</span></a>
+                <a href="#contact" class="nav-link nav-link-cta"><span>Contact</span></a>
+                <div class="nav-links-foot">
+                    <a href="https://github.com/sushil2005" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="https://www.linkedin.com/in/sushil-gaire-585075332/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+                </div>
             </div>
 
             <div class="nav-actions">
@@ -166,11 +95,10 @@
                     <a href="https://github.com/sushil2005" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
                     <a href="https://www.linkedin.com/in/sushil-gaire-585075332/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
                 </div>
-                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
-                    <i class="fas fa-sun"></i>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light and dark theme" title="Toggle theme">
+                    <i class="fas fa-moon" aria-hidden="true"></i>
                 </button>
-                <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
-                    <span class="bar"></span>
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
                     <span class="bar"></span>
                     <span class="bar"></span>
                 </button>
@@ -179,160 +107,195 @@
     </header>
 
     <main id="main-content">
+
+        <!-- ============ HERO ============ -->
         <section id="home" class="hero-section">
-            <div class="hero-bg-canvas" id="signal-lattice-container"></div>
+            <div class="hero-bg-canvas" id="hero-canvas" aria-hidden="true"></div>
+            <div class="hero-grain" aria-hidden="true"></div>
+
             <div class="hero-container">
-                <div class="hero-content">
+                <div class="hero-top">
                     <div class="hero-badge">
                         <span class="status-dot"></span> Available for Opportunities
                     </div>
-                    <h1 class="hero-title">
-                        Hi, I'm <span class="gradient-text">Sushil Gaire</span>
-                    </h1>
-                    <div class="hero-headline">
-                        <span class="typing-prefix">> </span><span id="typed-text" class="typed-text"></span><span class="cursor">_</span>
+                    <span class="hero-meta mono">Nepal &mdash; Lalitpur / Palpa</span>
+                </div>
+
+                <div class="hero-main">
+                    <div class="hero-content">
+                        <p class="hero-hi">Hi, I'm</p>
+                        <h1 class="hero-title" aria-label="Sushil Gaire">
+                            <span class="hero-line"><span class="hero-word" data-split>Sushil</span></span>
+                            <span class="hero-line"><span class="hero-word gradient-text" data-split>Gaire</span></span>
+                        </h1>
+                        <div class="hero-headline" aria-live="off">
+                            <span class="typing-prefix mono">&gt;</span>
+                            <span id="typed-text" class="typed-text">AI/ML Engineer</span><span class="cursor-caret" aria-hidden="true"></span>
+                        </div>
                     </div>
-                    <p class="hero-description">
-                        Building intelligent applications, modern web experiences and practical automation solutions.
-                    </p>
-                    <div class="hero-tags">
-                        <span class="tech-tag">AI/ML</span>
-                        <span class="separator">•</span>
-                        <span class="tech-tag">Full-Stack</span>
-                        <span class="separator">•</span>
-                        <span class="tech-tag">Automation & DevOps Enthusiast</span>
+
+                    <aside class="hero-visual" aria-label="Portrait">
+                        <div class="profile-container" data-tilt="6">
+                            <svg class="profile-ring" viewBox="0 0 200 200" aria-hidden="true">
+                                <defs><path id="ring-path" d="M100,100 m-86,0 a86,86 0 1,1 172,0 a86,86 0 1,1 -172,0"/></defs>
+                                <text><textPath href="#ring-path" startOffset="0">Available for Opportunities &bull; AI/ML &bull; Full-Stack &bull; Automation &bull; </textPath></text>
+                            </svg>
+                            <div class="profile-wrapper">
+                                <img src="my photo.jpeg" alt="Sushil Gaire - Profile Photo" class="profile-img" width="400" height="400" fetchpriority="high" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                <div class="profile-fallback"><span>SG</span></div>
+                            </div>
+                            <div class="floating-badge badge-ai"><i class="fas fa-brain"></i> AI / ML</div>
+                            <div class="floating-badge badge-code"><i class="fas fa-code"></i> Full-Stack</div>
+                        </div>
+                    </aside>
+                </div>
+
+                <div class="hero-bottom">
+                    <div class="hero-copy">
+                        <p class="hero-description">
+                            Building intelligent applications, modern web experiences and practical automation solutions.
+                        </p>
+                        <div class="hero-tags">
+                            <span class="tech-tag">AI/ML</span>
+                            <span class="separator">•</span>
+                            <span class="tech-tag">Full-Stack</span>
+                            <span class="separator">•</span>
+                            <span class="tech-tag">Automation &amp; DevOps Enthusiast</span>
+                        </div>
                     </div>
                     <div class="hero-cta">
-                        <a href="#projects" class="btn btn-primary">
+                        <a href="#projects" class="btn btn-primary magnetic">
                             <span>View My Work</span>
                             <i class="fas fa-arrow-right"></i>
                         </a>
-                        <a href="#contact" class="btn btn-secondary">
+                        <a href="#contact" class="btn btn-secondary magnetic">
                             <span>Connect With Me</span>
                         </a>
                     </div>
                 </div>
-
-                <div class="hero-visual">
-                    <div class="profile-container">
-                        <div class="profile-ring"></div>
-                        <div class="profile-glow"></div>
-                        <div class="profile-wrapper">
-        <img src="my photo.jpeg" alt="Sushil Gaire - Profile Photo" class="profile-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                            <div class="profile-fallback">
-                                <span>SG</span>
-                            </div>
-                        </div>
-                        <div class="floating-badge badge-ai">
-                            <i class="fas fa-brain"></i> AI / ML
-                        </div>
-                        <div class="floating-badge badge-code">
-                            <i class="fas fa-code"></i> Full-Stack
-                        </div>
-                    </div>
-                </div>
             </div>
+
+            <a href="#about" class="scroll-cue mono" aria-label="Scroll to About">
+                <span>Scroll</span><i></i>
+            </a>
         </section>
 
+        <div class="marquee" aria-hidden="true">
+            <div class="marquee-track">
+                <span>Python</span><b>✦</b><span>FastAPI</span><b>✦</b><span>React</span><b>✦</b><span>TypeScript</span><b>✦</b><span>Machine Learning</span><b>✦</b><span>Generative AI</span><b>✦</b><span>MySQL</span><b>✦</b><span>Docker</span><b>✦</b><span>Automation</span><b>✦</b>
+                <span>Python</span><b>✦</b><span>FastAPI</span><b>✦</b><span>React</span><b>✦</b><span>TypeScript</span><b>✦</b><span>Machine Learning</span><b>✦</b><span>Generative AI</span><b>✦</b><span>MySQL</span><b>✦</b><span>Docker</span><b>✦</b><span>Automation</span><b>✦</b>
+            </div>
+        </div>
+
+        <!-- ============ ABOUT ============ -->
         <section id="about" class="section about-section">
             <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">About Me</span>
-                    <h2 class="section-title">Driven by Curiosity & Code</h2>
+                <div class="section-header" data-reveal>
+                    <span class="section-tag mono"><b>01</b> About Me</span>
+                    <h2 class="section-title">Driven by <em>Curiosity</em> &amp; Code</h2>
                     <p class="section-subtitle">Get to know my background, philosophy, and approach to technology.</p>
                 </div>
 
                 <div class="about-grid">
-                    <div class="about-text-card glass-card">
-                        <h3>Who I Am</h3>
-                        <p>
+                    <div class="about-text-card">
+                        <h3 class="mono label-h" data-reveal>Who I Am</h3>
+                        <p class="about-lead" data-reveal>
                             I’m <strong>Sushil Gaire</strong>, an Information Technology Engineering student and aspiring AI/ML Engineer from <strong>Nepal 🇳🇵</strong>, passionate about building intelligent, practical and impactful technology.
                         </p>
-                        <p>
+                        <p data-reveal>
                             I enjoy combining Artificial Intelligence, Machine Learning, Generative AI, software development, automation and modern web technologies to turn ideas into useful real-world applications.
                         </p>
-                        <p>
+                        <p data-reveal>
                             My long-term goal is to become a highly capable AI/ML and full-stack engineer who can design, develop and deploy practical technology that creates real-world value.
                         </p>
                     </div>
 
-                    <div class="about-pillars-grid">
-                        <div class="pillar-card glass-card">
+                    <ol class="about-pillars-grid">
+                        <li class="pillar-card" data-reveal>
+                            <span class="pillar-no mono">01</span>
                             <div class="pillar-icon"><i class="fas fa-hammer"></i></div>
-                            <h4>Learning by Building</h4>
-                            <p>Instead of only studying technologies theoretically, I experiment with new tools, develop projects, and solve real challenges.</p>
-                        </div>
-                        <div class="pillar-card glass-card">
+                            <div>
+                                <h4>Learning by Building</h4>
+                                <p>Instead of only studying technologies theoretically, I experiment with new tools, develop projects, and solve real challenges.</p>
+                            </div>
+                        </li>
+                        <li class="pillar-card" data-reveal>
+                            <span class="pillar-no mono">02</span>
                             <div class="pillar-icon"><i class="fas fa-network-wired"></i></div>
-                            <h4>AI + Web + Automation</h4>
-                            <p>Bridging the gap between robust backend intelligence, responsive web interfaces, and seamless workflow automation.</p>
-                        </div>
-                        <div class="pillar-card glass-card">
+                            <div>
+                                <h4>AI + Web + Automation</h4>
+                                <p>Bridging the gap between robust backend intelligence, responsive web interfaces, and seamless workflow automation.</p>
+                            </div>
+                        </li>
+                        <li class="pillar-card" data-reveal>
+                            <span class="pillar-no mono">03</span>
                             <div class="pillar-icon"><i class="fas fa-lightbulb"></i></div>
-                            <h4>Problem Solving</h4>
-                            <p>Analyzing bottlenecks, debugging systematically, and continuously exploring better, cleaner ways to architect software.</p>
-                        </div>
-                        <div class="pillar-card glass-card">
+                            <div>
+                                <h4>Problem Solving</h4>
+                                <p>Analyzing bottlenecks, debugging systematically, and continuously exploring better, cleaner ways to architect software.</p>
+                            </div>
+                        </li>
+                        <li class="pillar-card" data-reveal>
+                            <span class="pillar-no mono">04</span>
                             <div class="pillar-icon"><i class="fas fa-sync-alt"></i></div>
-                            <h4>Continuous Improvement</h4>
-                            <p>Embracing a growth mindset: build, experiment, debug, improve, and build again with higher efficiency.</p>
-                        </div>
-                    </div>
+                            <div>
+                                <h4>Continuous Improvement</h4>
+                                <p>Embracing a growth mindset: build, experiment, debug, improve, and build again with higher efficiency.</p>
+                            </div>
+                        </li>
+                    </ol>
                 </div>
             </div>
         </section>
 
+        <!-- ============ SKILLS ============ -->
         <section id="skills" class="section skills-section">
             <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">Technical Expertise</span>
-                    <h2 class="section-title">Skills & Capabilities</h2>
+                <div class="section-header" data-reveal>
+                    <span class="section-tag mono"><b>02</b> Technical Expertise</span>
+                    <h2 class="section-title">Skills &amp; <em>Capabilities</em></h2>
                     <p class="section-subtitle">Categorized technical competence reflecting current focus and practical application.</p>
                 </div>
 
-                <div class="skills-grid" id="skills-container">
-                    </div>
+                <div class="skills-grid" id="skills-container"></div>
             </div>
         </section>
 
+        <!-- ============ EXPERIENCE ============ -->
         <section id="experience" class="section experience-section">
             <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">Career Journey</span>
-                    <h2 class="section-title">Experience & Practical Exposure</h2>
+                <div class="section-header" data-reveal>
+                    <span class="section-tag mono"><b>03</b> Career Journey</span>
+                    <h2 class="section-title">Experience &amp; <em>Practical</em> Exposure</h2>
                     <p class="section-subtitle">1–2 years of hands-on exploration across software development, AI, and digital ecosystems.</p>
                 </div>
 
                 <div class="timeline" id="experience-timeline">
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content glass-card">
-                            <span class="timeline-date">2024 – Present</span>
-                            <h3>AI Development & Vibe Coding</h3>
+                    <div class="timeline-item" data-reveal>
+                        <span class="timeline-date mono">2024 – Present</span>
+                        <div class="timeline-content">
+                            <h3>AI Development &amp; Vibe Coding</h3>
                             <p>Building generative AI tools, prompt engineering pipelines, OCR-integrated applications, and experimenting with advanced AI-assisted development workflows.</p>
                         </div>
                     </div>
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content glass-card">
-                            <span class="timeline-date">2024 – Present</span>
+                    <div class="timeline-item" data-reveal>
+                        <span class="timeline-date mono">2024 – Present</span>
+                        <div class="timeline-content">
                             <h3>Full-Stack Web Development</h3>
                             <p>Developing responsive web apps, REST APIs, database integrations, and dynamic user interfaces using React, FastAPI, Node.js, and Tailwind CSS.</p>
                         </div>
                     </div>
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content glass-card">
-                            <span class="timeline-date">Ongoing Growth</span>
-                            <h3>AI Content Creation & Digital Marketing</h3>
+                    <div class="timeline-item" data-reveal>
+                        <span class="timeline-date mono">Ongoing Growth</span>
+                        <div class="timeline-content">
+                            <h3>AI Content Creation &amp; Digital Marketing</h3>
                             <p>Producing technical content, sharing developer insights, engaging with online tech communities, and mastering digital marketing strategies.</p>
                         </div>
                     </div>
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content glass-card">
-                            <span class="timeline-date">Continuous Engagement</span>
-                            <h3>Public Speaking & Technical Communication</h3>
+                    <div class="timeline-item" data-reveal>
+                        <span class="timeline-date mono">Continuous Engagement</span>
+                        <div class="timeline-content">
+                            <h3>Public Speaking &amp; Technical Communication</h3>
                             <p>Communicating technical concepts effectively, collaborating with peers in engineering student branches, and sharing knowledge openly.</p>
                         </div>
                     </div>
@@ -340,108 +303,142 @@
             </div>
         </section>
 
+        <!-- ============ PROJECTS ============ -->
         <section id="projects" class="section projects-section">
             <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">Portfolio Work</span>
-                    <h2 class="section-title">Featured Projects</h2>
+                <div class="section-header" data-reveal>
+                    <span class="section-tag mono"><b>04</b> Portfolio Work</span>
+                    <h2 class="section-title">Featured <em>Projects</em></h2>
                     <p class="section-subtitle">Real-world applications built from scratch to solve practical challenges.</p>
                 </div>
 
                 <div class="projects-grid" id="projects-grid">
-                    <div class="project-card glass-card" data-project-id="1">
-                        <div class="project-header">
-                            <span class="project-category">Full-Stack / AI Tool</span>
-                            <span class="project-status not-deployed">Not Deployed Yet</span>
-                        </div>
-                        <h3 class="project-name">Birthday Quote Generator</h3>
-                        <p class="project-desc">A modern full-stack web application for generating personalized birthday wishes using Vanilla JavaScript, Tailwind CSS, and FastAPI.</p>
-                        <div class="project-tech-stack">
-                            <span class="tech-badge">HTML</span>
-                            <span class="tech-badge">CSS</span>
-                            <span class="tech-badge">JavaScript</span>
-                            <span class="tech-badge">Tailwind CSS</span>
-                            <span class="tech-badge">Python</span>
-                            <span class="tech-badge">FastAPI</span>
-                        </div>
-                        <div class="project-footer">
-                            <a href="https://github.com/sushil2005" target="_blank" rel="noopener noreferrer" class="btn-icon" aria-label="GitHub Repository"><i class="fab fa-github"></i> Code</a>
-                            <button class="btn-text open-modal-btn" data-id="1">Details <i class="fas fa-arrow-right"></i></button>
-                        </div>
-                    </div>
 
-                    <div class="project-card glass-card" data-project-id="2">
-                        <div class="project-header">
-                            <span class="project-category">Full-Stack Web App</span>
-                            <span class="project-status deployed">Live Beta</span>
+                    <article class="project-card" data-project-id="1" data-variant="1" data-reveal>
+                        <div class="project-visual" data-tilt="5">
+                            <div class="pv-art" aria-hidden="true"><i></i><i></i><i></i></div>
+                            <span class="pv-no">01</span>
+                            <span class="pv-cat mono">Full-Stack / AI Tool</span>
                         </div>
-                        <h3 class="project-name">College Lost and Found Management System</h3>
-                        <p class="project-desc">A web-based College Lost and Found Management System that helps students and staff report, search, manage, and claim lost and found items efficiently.</p>
-                        <div class="project-tech-stack">
-                            <span class="tech-badge">React</span>
-                            <span class="tech-badge">Python</span>
-                            <span class="tech-badge">FastAPI</span>
-                            <span class="tech-badge">MySQL</span>
-                            <span class="tech-badge">REST API</span>
-                            <span class="tech-badge">Authentication</span>
-                        </div>
-                        <div class="project-footer">
-                            <div class="project-links-group">
-                                <a href="https://github.com/sushil2005" target="_blank" rel="noopener noreferrer" class="btn-icon" aria-label="GitHub Repository"><i class="fab fa-github"></i> Code</a>
-                                <a href="https://lostand-found-beta.vercel.app/login" target="_blank" rel="noopener noreferrer" class="btn-icon live-btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        <div class="project-body">
+                            <div class="project-header">
+                                <span class="project-category mono">Full-Stack / AI Tool</span>
+                                <span class="project-status not-deployed">Not Deployed Yet</span>
                             </div>
-                            <button class="btn-text open-modal-btn" data-id="2">Details <i class="fas fa-arrow-right"></i></button>
-                        </div>
-                    </div>
-
-                    <div class="project-card glass-card" data-project-id="3">
-                        <div class="project-header">
-                            <span class="project-category">AI / Healthcare Web App</span>
-                            <span class="project-status not-deployed">Not Deployed Yet</span>
-                        </div>
-                        <h3 class="project-name">Blood Donation Nepal</h3>
-                        <p class="project-desc">A full-stack blood donation platform for Nepal with donor registration, blood-group search, authentication, and blood-test OCR analysis.</p>
-                        <div class="project-tech-stack">
-                            <span class="tech-badge">HTML</span>
-                            <span class="tech-badge">CSS</span>
-                            <span class="tech-badge">JavaScript</span>
-                            <span class="tech-badge">Python</span>
-                            <span class="tech-badge">MySQL</span>
-                            <span class="tech-badge">OCR</span>
-                            <span class="tech-badge">Authentication</span>
-                        </div>
-                        <div class="project-footer">
-                            <a href="https://github.com/sushil2005" target="_blank" rel="noopener noreferrer" class="btn-icon" aria-label="GitHub Repository"><i class="fab fa-github"></i> Code</a>
-                            <button class="btn-text open-modal-btn" data-id="3">Details <i class="fas fa-arrow-right"></i></button>
-                        </div>
-                    </div>
-
-                    <div class="project-card glass-card" data-project-id="4">
-                        <div class="project-header">
-                            <span class="project-category">Frontend / API App</span>
-                            <span class="project-status deployed">Live Production</span>
-                        </div>
-                        <h3 class="project-name">SkyPulse Weather App</h3>
-                        <p class="project-desc">A modern, responsive weather application providing real-time weather data, forecasts, location-based weather, favorites, and dynamic weather-themed UI.</p>
-                        <div class="project-tech-stack">
-                            <span class="tech-badge">React</span>
-                            <span class="tech-badge">TypeScript</span>
-                            <span class="tech-badge">Python</span>
-                            <span class="tech-badge">Weather API</span>
-                            <span class="tech-badge">Responsive UI</span>
-                        </div>
-                        <div class="project-footer">
-                            <div class="project-links-group">
-                                <a href="https://github.com/sushil2005" target="_blank" rel="noopener noreferrer" class="btn-icon" aria-label="GitHub Repository"><i class="fab fa-github"></i> Code</a>
-                                <a href="https://skypulse-weather-app-delta.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-icon live-btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <h3 class="project-name">Birthday Quote Generator</h3>
+                            <p class="project-desc">A modern full-stack web application for generating personalized birthday wishes using Vanilla JavaScript, Tailwind CSS, and FastAPI.</p>
+                            <div class="project-tech-stack">
+                                <span class="tech-badge">HTML</span>
+                                <span class="tech-badge">CSS</span>
+                                <span class="tech-badge">JavaScript</span>
+                                <span class="tech-badge">Tailwind CSS</span>
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">FastAPI</span>
                             </div>
-                            <button class="btn-text open-modal-btn" data-id="4">Details <i class="fas fa-arrow-right"></i></button>
+                            <div class="project-footer">
+                                <div class="project-links-group">
+                                    <a href="https://github.com/sushil2005" target="_blank" rel="noopener noreferrer" class="btn-icon" aria-label="GitHub Repository for Birthday Quote Generator"><i class="fab fa-github"></i> Code</a>
+                                </div>
+                                <button class="btn-text open-modal-btn" data-id="1">Details <i class="fas fa-arrow-right"></i></button>
+                            </div>
                         </div>
-                    </div>
+                    </article>
+
+                    <article class="project-card" data-project-id="2" data-variant="2" data-reveal>
+                        <div class="project-visual" data-tilt="5">
+                            <div class="pv-art" aria-hidden="true"><i></i><i></i><i></i></div>
+                            <span class="pv-no">02</span>
+                            <span class="pv-cat mono">Full-Stack Web App</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-header">
+                                <span class="project-category mono">Full-Stack Web App</span>
+                                <span class="project-status deployed">Live Beta</span>
+                            </div>
+                            <h3 class="project-name">College Lost and Found Management System</h3>
+                            <p class="project-desc">A web-based College Lost and Found Management System that helps students and staff report, search, manage, and claim lost and found items efficiently.</p>
+                            <div class="project-tech-stack">
+                                <span class="tech-badge">React</span>
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">FastAPI</span>
+                                <span class="tech-badge">MySQL</span>
+                                <span class="tech-badge">REST API</span>
+                                <span class="tech-badge">Authentication</span>
+                            </div>
+                            <div class="project-footer">
+                                <div class="project-links-group">
+                                    <a href="https://github.com/sushil2005" target="_blank" rel="noopener noreferrer" class="btn-icon" aria-label="GitHub Repository for College Lost and Found Management System"><i class="fab fa-github"></i> Code</a>
+                                    <a href="https://lostand-found-beta.vercel.app/login" target="_blank" rel="noopener noreferrer" class="btn-icon live-btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                                </div>
+                                <button class="btn-text open-modal-btn" data-id="2">Details <i class="fas fa-arrow-right"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-project-id="3" data-variant="3" data-reveal>
+                        <div class="project-visual" data-tilt="5">
+                            <div class="pv-art" aria-hidden="true"><i></i><i></i><i></i></div>
+                            <span class="pv-no">03</span>
+                            <span class="pv-cat mono">AI / Healthcare Web App</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-header">
+                                <span class="project-category mono">AI / Healthcare Web App</span>
+                                <span class="project-status not-deployed">Not Deployed Yet</span>
+                            </div>
+                            <h3 class="project-name">Blood Donation Nepal</h3>
+                            <p class="project-desc">A full-stack blood donation platform for Nepal with donor registration, blood-group search, authentication, and blood-test OCR analysis.</p>
+                            <div class="project-tech-stack">
+                                <span class="tech-badge">HTML</span>
+                                <span class="tech-badge">CSS</span>
+                                <span class="tech-badge">JavaScript</span>
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">MySQL</span>
+                                <span class="tech-badge">OCR</span>
+                                <span class="tech-badge">Authentication</span>
+                            </div>
+                            <div class="project-footer">
+                                <div class="project-links-group">
+                                    <a href="https://github.com/sushil2005" target="_blank" rel="noopener noreferrer" class="btn-icon" aria-label="GitHub Repository for Blood Donation Nepal"><i class="fab fa-github"></i> Code</a>
+                                </div>
+                                <button class="btn-text open-modal-btn" data-id="3">Details <i class="fas fa-arrow-right"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-project-id="4" data-variant="4" data-reveal>
+                        <div class="project-visual" data-tilt="5">
+                            <div class="pv-art" aria-hidden="true"><i></i><i></i><i></i></div>
+                            <span class="pv-no">04</span>
+                            <span class="pv-cat mono">Frontend / API App</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-header">
+                                <span class="project-category mono">Frontend / API App</span>
+                                <span class="project-status deployed">Live Production</span>
+                            </div>
+                            <h3 class="project-name">SkyPulse Weather App</h3>
+                            <p class="project-desc">A modern, responsive weather application providing real-time weather data, forecasts, location-based weather, favorites, and dynamic weather-themed UI.</p>
+                            <div class="project-tech-stack">
+                                <span class="tech-badge">React</span>
+                                <span class="tech-badge">TypeScript</span>
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">Weather API</span>
+                                <span class="tech-badge">Responsive UI</span>
+                            </div>
+                            <div class="project-footer">
+                                <div class="project-links-group">
+                                    <a href="https://github.com/sushil2005" target="_blank" rel="noopener noreferrer" class="btn-icon" aria-label="GitHub Repository for SkyPulse Weather App"><i class="fab fa-github"></i> Code</a>
+                                    <a href="https://skypulse-weather-app-delta.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-icon live-btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                                </div>
+                                <button class="btn-text open-modal-btn" data-id="4">Details <i class="fas fa-arrow-right"></i></button>
+                            </div>
+                        </div>
+                    </article>
                 </div>
 
-                <div class="projects-cta-container">
-                    <a href="https://github.com/sushil2005" target="_blank" rel="noopener noreferrer" class="btn btn-secondary explore-github-btn">
+                <div class="projects-cta-container" data-reveal>
+                    <a href="https://github.com/sushil2005" target="_blank" rel="noopener noreferrer" class="btn btn-secondary explore-github-btn magnetic">
                         <i class="fab fa-github"></i>
                         <span>Explore More Projects on GitHub</span>
                     </a>
@@ -449,110 +446,103 @@
             </div>
         </section>
 
+        <!-- ============ EDUCATION ============ -->
         <section id="education" class="section education-section">
             <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">Academic Background</span>
-                    <h2 class="section-title">Education Timeline</h2>
+                <div class="section-header" data-reveal>
+                    <span class="section-tag mono"><b>05</b> Academic Background</span>
+                    <h2 class="section-title">Education <em>Timeline</em></h2>
                     <p class="section-subtitle">My academic foundation in engineering and sciences.</p>
                 </div>
 
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content glass-card">
-                            <span class="timeline-date">2024 – Present</span>
-                            <h3>Bachelor of Engineering in Information Technology (BEIT)</h3>
-                            <h4>Nepal College of Information Technology (NCIT)</h4>
-                            <p class="timeline-location"><i class="fas fa-map-marker-alt"></i> Balkumari, Lalitpur, Nepal • Affiliated to Pokhara University</p>
-                            <p>Focusing on core computer science concepts, software engineering principles, advanced programming, data structures, and intelligent systems.</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content glass-card">
-                            <span class="timeline-date">Higher Secondary Education (+2)</span>
-                            <h3>Science Stream</h3>
-                            <h4>Millennium Secondary School</h4>
-                            <p class="timeline-location"><i class="fas fa-map-marker-alt"></i> Tansen, Palpa, Nepal</p>
-                            <p>Built a solid foundation in mathematics, physics, chemistry, and analytical problem-solving.</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content glass-card">
-                            <span class="timeline-date">School Education</span>
-                            <h3>Secondary Education Examination (SEE)</h3>
-                            <h4>Vishnu Secondary School</h4>
-                            <p class="timeline-location"><i class="fas fa-map-marker-alt"></i> Pokharathok, Palpa, Nepal</p>
-                            <p>Completed foundational schooling with excellence in core sciences and mathematics.</p>
-                        </div>
-                    </div>
+                <div class="edu-grid">
+                    <article class="edu-item" data-reveal>
+                        <span class="timeline-date mono">2024 – Present</span>
+                        <h3>Bachelor of Engineering in Information Technology (BEIT)</h3>
+                        <h4>Nepal College of Information Technology (NCIT)</h4>
+                        <p class="timeline-location"><i class="fas fa-map-marker-alt"></i> Balkumari, Lalitpur, Nepal • Affiliated to Pokhara University</p>
+                        <p>Focusing on core computer science concepts, software engineering principles, advanced programming, data structures, and intelligent systems.</p>
+                    </article>
+                    <article class="edu-item" data-reveal>
+                        <span class="timeline-date mono">Higher Secondary Education (+2)</span>
+                        <h3>Science Stream</h3>
+                        <h4>Millennium Secondary School</h4>
+                        <p class="timeline-location"><i class="fas fa-map-marker-alt"></i> Tansen, Palpa, Nepal</p>
+                        <p>Built a solid foundation in mathematics, physics, chemistry, and analytical problem-solving.</p>
+                    </article>
+                    <article class="edu-item" data-reveal>
+                        <span class="timeline-date mono">School Education</span>
+                        <h3>Secondary Education Examination (SEE)</h3>
+                        <h4>Vishnu Secondary School</h4>
+                        <p class="timeline-location"><i class="fas fa-map-marker-alt"></i> Pokharathok, Palpa, Nepal</p>
+                        <p>Completed foundational schooling with excellence in core sciences and mathematics.</p>
+                    </article>
                 </div>
             </div>
         </section>
 
+        <!-- ============ CERTIFICATES ============ -->
         <section id="certificates" class="section certificates-section">
             <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">Credentials & Growth</span>
-                    <h2 class="section-title">Certificates & Achievements</h2>
+                <div class="section-header" data-reveal>
+                    <span class="section-tag mono"><b>06</b> Credentials &amp; Growth</span>
+                    <h2 class="section-title">Certificates &amp; <em>Achievements</em></h2>
                     <p class="section-subtitle">Professional certifications and verified continuous learning milestones.</p>
                 </div>
 
-                <div class="certificates-grid" id="certificates-grid">
-                    </div>
+                <div class="certificates-grid" id="certificates-grid"></div>
             </div>
         </section>
 
+        <!-- ============ COMMUNITY ============ -->
         <section id="community" class="section community-section">
             <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">Engagement & Interests</span>
-                    <h2 class="section-title">Community & Hobbies</h2>
-               <p class="section-subtitle">Active involvement in professional engineering bodies and personal pursuits.</p>
+                <div class="section-header" data-reveal>
+                    <span class="section-tag mono"><b>07</b> Engagement &amp; Interests</span>
+                    <h2 class="section-title">Community &amp; <em>Hobbies</em></h2>
+                    <p class="section-subtitle">Active involvement in professional engineering bodies and personal pursuits.</p>
                 </div>
 
                 <div class="community-hobbies-grid">
                     <div class="community-column">
-                        <h3 class="column-title"><i class="fas fa-users"></i> Community & Memberships</h3>
+                        <h3 class="column-title mono"><i class="fas fa-users"></i> Community &amp; Memberships</h3>
                         <div class="community-cards">
-                            <a href="https://nec.gov.np/" target="_blank" rel="noopener noreferrer" class="community-card glass-card">
+                            <a href="https://nec.gov.np/" target="_blank" rel="noopener noreferrer" class="community-card" data-reveal>
                                 <div>
                                     <h4>Nepal Engineering Council (NEC)</h4>
-                                    <p>Registered Engineering Student & Professional Network</p>
+                                    <p>Registered Engineering Student &amp; Professional Network</p>
                                 </div>
-                                <i class="fas fa-external-link-alt"></i>
+                                <i class="fas fa-arrow-up-right-from-square"></i>
                             </a>
-                            <a href="https://studentbranches.ieee.org/np-ncit/" target="_blank" rel="noopener noreferrer" class="community-card glass-card">
+                            <a href="https://studentbranches.ieee.org/np-ncit/" target="_blank" rel="noopener noreferrer" class="community-card" data-reveal>
                                 <div>
                                     <h4>IEEE NCIT Student Branch / Society</h4>
                                     <p>Active Student Member</p>
                                 </div>
-                                <i class="fas fa-external-link-alt"></i>
+                                <i class="fas fa-arrow-up-right-from-square"></i>
                             </a>
-                            <a href="https://nosk.org.np/" target="_blank" rel="noopener noreferrer" class="community-card glass-card">
+                            <a href="https://nosk.org.np/" target="_blank" rel="noopener noreferrer" class="community-card" data-reveal>
                                 <div>
                                     <h4>Nepal Open Source Community (NOSK)</h4>
-                                    <p>Open Source Advocate & Contributor</p>
+                                    <p>Open Source Advocate &amp; Contributor</p>
                                 </div>
-                                <i class="fas fa-external-link-alt"></i>
+                                <i class="fas fa-arrow-up-right-from-square"></i>
                             </a>
-                            <a href="https://www.hultprize.org/" target="_blank" rel="noopener noreferrer" class="community-card glass-card">
+                            <a href="https://www.hultprize.org/" target="_blank" rel="noopener noreferrer" class="community-card" data-reveal>
                                 <div>
                                     <h4>Hult Prize</h4>
-                                    <p>Participant & Innovation Enthusiast</p>
+                                    <p>Participant &amp; Innovation Enthusiast</p>
                                 </div>
-                                <i class="fas fa-external-link-alt"></i>
+                                <i class="fas fa-arrow-up-right-from-square"></i>
                             </a>
                         </div>
                     </div>
 
                     <div class="hobbies-column">
-                        <h3 class="column-title"><i class="fas fa-heart"></i> Hobbies & Interests</h3>
-                        <div class="hobbies-tags-grid glass-card">
-                            <span class="hobby-tag"><i class="fas fa-code"></i> Coding & Tinkering</span>
-                            <span class="hobby-tag"><i class="fas fa-book-open"></i> Reading & Continuous Learning</span>
+                        <h3 class="column-title mono"><i class="fas fa-heart"></i> Hobbies &amp; Interests</h3>
+                        <div class="hobbies-tags-grid" data-reveal>
+                            <span class="hobby-tag"><i class="fas fa-code"></i> Coding &amp; Tinkering</span>
+                            <span class="hobby-tag"><i class="fas fa-book-open"></i> Reading &amp; Continuous Learning</span>
                             <span class="hobby-tag"><i class="fas fa-microphone-alt"></i> Stand-up Comedy</span>
                             <span class="hobby-tag"><i class="fas fa-paint-brush"></i> Caricature / Mimicry</span>
                             <span class="hobby-tag"><i class="fas fa-bullhorn"></i> Public Speaking</span>
@@ -563,45 +553,46 @@
             </div>
         </section>
 
+        <!-- ============ CONTACT ============ -->
         <section id="contact" class="section contact-section">
             <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">Get In Touch</span>
-                    <h2 class="section-title">Let's Connect</h2>
+                <div class="section-header" data-reveal>
+                    <span class="section-tag mono"><b>08</b> Get In Touch</span>
+                    <h2 class="section-title">Let's <em>Connect</em></h2>
                     <p class="section-subtitle">Have an opportunity, question, or project in mind? Reach out directly.</p>
                 </div>
 
                 <div class="contact-grid">
-                    <div class="contact-info glass-card">
+                    <div class="contact-info" data-reveal>
                         <h3>Contact Information</h3>
                         <p>I am currently open to internship opportunities, collaborative engineering projects, and full-time AI/ML or web development roles.</p>
-                        
+
                         <div class="contact-details">
                             <div class="contact-item">
                                 <div class="contact-icon"><i class="fas fa-envelope"></i></div>
                                 <div>
-                                    <span class="label">Email</span>
+                                    <span class="label mono">Email</span>
                                     <a href="mailto:sushilgaire61@example.com">sushilgaire61@example.com</a>
                                 </div>
                             </div>
                             <div class="contact-item">
                                 <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
                                 <div>
-                                    <span class="label">Location</span>
+                                    <span class="label mono">Location</span>
                                     <span>Lalitpur / Palpa, Nepal </span>
                                 </div>
                             </div>
                             <div class="contact-item">
                                 <div class="contact-icon"><i class="fas fa-graduation-cap"></i></div>
                                 <div>
-                                    <span class="label">Institution</span>
+                                    <span class="label mono">Institution</span>
                                     <span>NCIT, Pokhara University</span>
                                 </div>
                             </div>
                         </div>
 
                         <div class="social-links-container">
-                            <span class="label">Social Profiles</span>
+                            <span class="label mono">Social Profiles</span>
                             <div class="social-icons">
                                 <a href="https://github.com/sushil2005" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
                                 <a href="https://www.linkedin.com/in/sushil-gaire-585075332/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
@@ -612,17 +603,17 @@
                         </div>
                     </div>
 
-                    <div class="contact-form-wrapper glass-card">
+                    <div class="contact-form-wrapper" data-reveal>
                         <form id="contact-form" class="contact-form" novalidate>
                             <div class="form-group">
                                 <label for="name">Your Name <span class="required">*</span></label>
-                                <input type="text" id="name" name="name" required placeholder="John Doe">
+                                <input type="text" id="name" name="name" required placeholder="John Doe" autocomplete="name">
                                 <span class="error-msg" id="name-error">Please enter your name.</span>
                             </div>
 
                             <div class="form-group">
                                 <label for="email">Your Email <span class="required">*</span></label>
-                                <input type="email" id="email" name="email" required placeholder="john@example.com">
+                                <input type="email" id="email" name="email" required placeholder="john@example.com" autocomplete="email">
                                 <span class="error-msg" id="email-error">Please enter a valid email address.</span>
                             </div>
 
@@ -643,7 +634,7 @@
                                 <i class="fas fa-paper-plane"></i>
                             </button>
 
-                            <div id="form-feedback" class="form-feedback hidden"></div>
+                            <div id="form-feedback" class="form-feedback hidden" role="status" aria-live="polite"></div>
                         </form>
                     </div>
                 </div>
@@ -655,11 +646,11 @@
         <div class="container footer-container">
             <div class="footer-info">
                 <a href="#home" class="footer-logo">Sushil<span class="accent">.Gaire</span></a>
-                <p>AI/ML Engineer • Full-Stack Developer • Automation & DevOps Enthusiast</p>
+                <p>AI/ML Engineer • Full-Stack Developer • Automation &amp; DevOps Enthusiast</p>
             </div>
 
             <div class="footer-links">
-                <h4>Quick Links</h4>
+                <h4 class="mono">Quick Links</h4>
                 <ul>
                     <li><a href="#home">Home</a></li>
                     <li><a href="#about">About</a></li>
@@ -670,7 +661,7 @@
             </div>
 
             <div class="footer-social">
-                <h4>Connect</h4>
+                <h4 class="mono">Connect</h4>
                 <div class="social-icons">
                     <a href="https://github.com/sushil2005" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
                     <a href="https://www.linkedin.com/in/sushil-gaire-585075332/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
@@ -680,6 +671,8 @@
                 </div>
             </div>
         </div>
+
+        <div class="footer-wordmark" aria-hidden="true">Sushil Gaire</div>
 
         <div class="footer-bottom">
             <div class="container footer-bottom-content">
@@ -691,46 +684,20 @@
         </div>
     </footer>
 
-    <div id="project-modal" class="modal-overlay hidden" role="dialog" aria-modal="true">
-        <div class="modal-content glass-card">
+    <div id="project-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-label="Project details">
+        <div class="modal-content">
             <button class="modal-close" id="modal-close-btn" aria-label="Close modal"><i class="fas fa-times"></i></button>
-            <div id="modal-body-content">
-                </div>
+            <div id="modal-body-content"></div>
         </div>
     </div>
 
-    <div id="certificate-modal" class="modal-overlay hidden" role="dialog" aria-modal="true">
-        <div class="modal-content glass-card certificate-modal-content">
+    <div id="certificate-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-label="Certificate preview">
+        <div class="modal-content certificate-modal-content">
             <button class="modal-close" id="cert-modal-close-btn" aria-label="Close modal"><i class="fas fa-times"></i></button>
-            <div id="cert-modal-body">
-                </div>
+            <div id="cert-modal-body"></div>
         </div>
     </div>
 
-
-    <script>
-        // Theme toggle
-        const themeToggle = document.getElementById('theme-toggle');
-
-        if (themeToggle) {
-            const savedTheme = localStorage.getItem('portfolio-theme');
-
-            if (savedTheme === 'light') {
-                document.documentElement.classList.add('light-theme');
-                themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
-            }
-
-            themeToggle.addEventListener('click', () => {
-                const isLight = document.documentElement.classList.toggle('light-theme');
-
-                localStorage.setItem('portfolio-theme', isLight ? 'light' : 'dark');
-                themeToggle.innerHTML = isLight
-                    ? '<i class="fas fa-moon"></i>'
-                    : '<i class="fas fa-sun"></i>';
-            });
-        }
-    </script>
-
-    <script src="script.js"></script>
+    <script type="module" src="script.js"></script>
 </body>
 </html>
